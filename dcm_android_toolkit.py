@@ -31,7 +31,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from pathlib import PurePosixPath
 from PySide6.QtCore import Qt, QTimer
-from PySide6.QtGui import QCloseEvent, QColor, QKeySequence, QShortcut, QTextCharFormat, QTextCursor
+from PySide6.QtGui import QCloseEvent, QColor, QIcon, QKeySequence, QShortcut, QTextCharFormat, QTextCursor
 from PySide6.QtWidgets import (
     QAbstractItemView,
     QApplication,
@@ -5693,6 +5693,9 @@ if __name__ == "__main__":
     qt_app = QApplication(sys.argv)
     qt_app.setApplicationName("DCM Android Toolkit")
     qt_app.setStyle("Fusion")
+    _app_icon_path = Path(__file__).resolve().parent / "assets" / "brand" / "dcm-appicon.png"
+    if _app_icon_path.exists():
+        qt_app.setWindowIcon(QIcon(str(_app_icon_path)))
     app = Deployer()
     app.show()
     if len(sys.argv) > 1 and sys.argv[1] == "--update-complete":

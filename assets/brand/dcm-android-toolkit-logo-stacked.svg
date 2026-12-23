@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -8 166 108" fill="none">
+  <style>
+    .dcm-stroke {
+      stroke-dasharray: 102;
+      stroke-dashoffset: 102;
+      animation: dcmDraw 1.05s cubic-bezier(0.37, 0, 0.63, 1) calc(var(--s, 0) * 0.55s) forwards;
+    }
+    .dcm-tech {
+      opacity: 0;
+      animation: dcmReveal 0.6s ease 1.25s forwards;
+    }
+    .dcm-infinity-glow {
+      stroke-dasharray: 18 82;
+      stroke-dashoffset: 100;
+      opacity: 0;
+      animation:
+        dcmGlowIn 0.6s ease 1.55s forwards,
+        dcmGlowOrbit 4.2s linear 1.55s infinite;
+    }
+    .dcm-subbrand-label {
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', system-ui, sans-serif;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      fill: #00E5FF;
+    }
+    @keyframes dcmDraw { to { stroke-dashoffset: 0; } }
+    @keyframes dcmReveal { to { opacity: 1; } }
+    @keyframes dcmGlowIn { to { opacity: 0.92; } }
+    @keyframes dcmGlowOrbit { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .dcm-stroke, .dcm-tech, .dcm-infinity-glow { animation: none !important; }
+      .dcm-stroke { stroke-dashoffset: 0; }
+      .dcm-tech { opacity: 1; }
+      .dcm-infinity-glow { opacity: 0.55; stroke-dashoffset: 12; }
+    }
+  </style>
+  <defs>
+    <mask id="dcm-android-toolkit-mask-dark-s" maskUnits="userSpaceOnUse" x="0" y="0" width="150" height="69">
+      <rect width="150" height="69" fill="black"/>
+      <path d="M 7.5 68 V 7.5 H 19 A 27 27 0 0 1 46 34.5 A 27 27 0 0 0 73 61.5 A 27 27 0 0 0 94.5 50.5" stroke="white" stroke-width="14" stroke-linecap="butt" stroke-linejoin="miter"/>
+      <path d="M 0 61.5 H 19 A 27 27 0 0 0 46 34.5 A 27 27 0 0 1 73 7.5 A 27 27 0 0 1 92 16 L 113 36 L 142 10 V 68" stroke="black" stroke-width="16.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+      <path d="M 0 61.5 H 19 A 27 27 0 0 0 46 34.5 A 27 27 0 0 1 73 7.5 A 27 27 0 0 1 92 16 L 113 36 L 142 10 V 68" stroke="white" stroke-width="14" stroke-linecap="butt" stroke-linejoin="miter"/>
+    </mask>
+    <pattern id="dcm-android-toolkit-grid-dark-s" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M 6 0 L 0 0 0 6" fill="none" stroke="rgba(0, 229, 255, 0.35)" stroke-width="0.45"/>
+      <circle cx="0" cy="0" r="0.55" fill="rgba(255, 255, 255, 0.45)"/>
+    </pattern>
+    <filter id="dcm-android-toolkit-glow-dark-s" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g class="dcm-tech">
+    <path d="M -6 8 V -4 H 6 M 144 -4 H 156 V 8 M -6 80 V 92 H 6 M 144 92 H 156 V 80" stroke="rgba(0, 229, 255, 0.45)" stroke-width="0.9" stroke-linecap="round"/>
+    <path d="M 46 -3 V 3 M 46 66 V 71" stroke="rgba(255, 255, 255, 0.35)" stroke-width="0.75" stroke-dasharray="1.5 1.5"/>
+  </g>
+  <g mask="url(#dcm-android-toolkit-mask-dark-s)">
+    <path class="dcm-stroke" style="--s:0" pathLength="100" d="M 7.5 68 V 7.5 H 19 A 27 27 0 0 1 46 34.5 A 27 27 0 0 0 73 61.5 A 27 27 0 0 0 94.5 50.5" stroke="#FFFFFF" stroke-width="14.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <path class="dcm-stroke" style="--s:1" pathLength="100" d="M 0 61.5 H 19 A 27 27 0 0 0 46 34.5 A 27 27 0 0 1 73 7.5 A 27 27 0 0 1 92 16 L 113 36 L 142 10 V 68" stroke="#FFFFFF" stroke-width="14.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <rect class="dcm-tech" width="150" height="69" fill="url(#dcm-android-toolkit-grid-dark-s)"/>
+    <path class="dcm-tech" d="M 7.5 68 V 7.5 H 19 A 27 27 0 0 1 46 34.5 A 27 27 0 0 0 73 61.5 A 27 27 0 0 0 94.5 50.5" stroke="rgba(3, 10, 28, 0.55)" stroke-width="1" stroke-dasharray="2.5 2.5"/>
+    <path class="dcm-tech" d="M 0 61.5 H 19 A 27 27 0 0 0 46 34.5 A 27 27 0 0 1 73 7.5 A 27 27 0 0 1 92 16 L 113 36 L 142 10 V 68" stroke="rgba(3, 10, 28, 0.55)" stroke-width="1" stroke-dasharray="2.5 2.5"/>
+    <g class="dcm-tech">
+      <circle cx="7.5" cy="7.5" r="1.7" fill="#030A1C" stroke="#00E5FF" stroke-width="0.9"/>
+      <circle cx="7.5" cy="61.5" r="1.7" fill="#030A1C" stroke="#00E5FF" stroke-width="0.9"/>
+      <circle cx="46" cy="34.5" r="2" fill="#030A1C" stroke="#00E5FF" stroke-width="1"/>
+      <circle cx="73" cy="7.5" r="1.7" fill="#030A1C" stroke="#00E5FF" stroke-width="0.9"/>
+      <circle cx="73" cy="61.5" r="1.7" fill="#030A1C" stroke="#00E5FF" stroke-width="0.9"/>
+      <circle cx="90.8" cy="54.8" r="1.7" fill="#030A1C" stroke="#00E5FF" stroke-width="0.9"/>
+      <circle cx="113" cy="36" r="1.7" fill="#030A1C" stroke="#00E5FF" stroke-width="0.9"/>
+      <circle cx="142" cy="10" r="1.7" fill="#030A1C" stroke="#00E5FF" stroke-width="0.9"/>
+      <circle cx="142" cy="61.5" r="1.7" fill="#030A1C" stroke="#00E5FF" stroke-width="0.9"/>
+    </g>
+    <path class="dcm-infinity-glow" pathLength="100" d="M 46 34.5 A 27 27 0 0 1 73 7.5 A 27 27 0 1 1 73 61.5 A 27 27 0 0 1 46 34.5 A 27 27 0 0 0 19 7.5 H 7.5 V 61.5 H 19 A 27 27 0 0 0 46 34.5 Z" stroke="#00E5FF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" filter="url(#dcm-android-toolkit-glow-dark-s)"/>
+  </g>
+  <text class="dcm-tech dcm-subbrand-label" x="77" y="87" text-anchor="middle">ANDROID TOOLKIT</text>
+</svg>

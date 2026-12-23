@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="avatar-bg" cx="80%" cy="20%" r="95%" fx="80%" fy="20%">
+      <stop offset="0%" stop-color="#0f336d"/>
+      <stop offset="48%" stop-color="#081d46"/>
+      <stop offset="100%" stop-color="#030a1c"/>
+    </radialGradient>
+    <mask id="dcm-avatar-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="150" height="69">
+      <rect width="150" height="69" fill="black"/>
+      <path d="M 7.5 68 V 7.5 H 19 A 27 27 0 0 1 46 34.5 A 27 27 0 0 0 73 61.5 A 27 27 0 0 0 94.5 50.5" stroke="white" stroke-width="14" stroke-linecap="butt" stroke-linejoin="miter"/>
+      <path d="M 0 61.5 H 19 A 27 27 0 0 0 46 34.5 A 27 27 0 0 1 73 7.5 A 27 27 0 0 1 92 16 L 113 36 L 142 10 V 68" stroke="black" stroke-width="16.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+      <path d="M 0 61.5 H 19 A 27 27 0 0 0 46 34.5 A 27 27 0 0 1 73 7.5 A 27 27 0 0 1 92 16 L 113 36 L 142 10 V 68" stroke="white" stroke-width="14" stroke-linecap="butt" stroke-linejoin="miter"/>
+    </mask>
+    <pattern id="dcm-avatar-grid" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M 6 0 L 0 0 0 6" fill="none" stroke="rgba(0, 229, 255, 0.35)" stroke-width="0.45"/>
+      <circle cx="0" cy="0" r="0.55" fill="rgba(255, 255, 255, 0.45)"/>
+    </pattern>
+  </defs>
+
+  <rect width="512" height="512" fill="url(#avatar-bg)"/>
+
+  <!-- Subtle constellation mesh background -->
+  <g stroke="rgba(255, 255, 255, 0.08)" stroke-width="1">
+    <path d="M 28 74 L 118 42 L 210 92 L 154 148 L 62 132 Z"/>
+    <path d="M 210 92 L 324 54 L 418 110 L 348 156 L 266 138 Z"/>
+    <path d="M 418 110 L 488 52 M 418 110 L 474 204 M 28 74 L -12 184"/>
+    <path d="M 38 356 L 122 396 L 78 476 L 16 446 Z"/>
+    <path d="M 122 396 L 226 372 L 298 444 L 194 486 Z"/>
+    <path d="M 298 444 L 404 384 L 478 456 L 372 496 Z"/>
+    <path d="M 404 384 L 486 314 M 404 384 L 348 156 M 62 132 L 38 356"/>
+  </g>
+  <g fill="#FFFFFF" opacity="0.26">
+    <circle cx="28" cy="74" r="2.2"/><circle cx="210" cy="92" r="2.5"/><circle cx="418" cy="110" r="2.4"/>
+    <circle cx="62" cy="132" r="2"/><circle cx="348" cy="156" r="2.2"/><circle cx="122" cy="396" r="2.5"/>
+    <circle cx="298" cy="444" r="2.3"/><circle cx="404" cy="384" r="2.6"/><circle cx="118" cy="42" r="2"/>
+    <circle cx="154" cy="148" r="2.2"/><circle cx="324" cy="54" r="2.4"/><circle cx="488" cy="52" r="2"/>
+    <circle cx="474" cy="204" r="2.2"/><circle cx="38" cy="356" r="2.2"/><circle cx="226" cy="372" r="2.2"/>
+    <circle cx="478" cy="456" r="2.3"/>
+  </g>
+
+  <!-- Centered static DCM wordmark -->
+  <g transform="translate(88 178) scale(2.24)">
+    <g>
+      <path d="M -6 8 V -4 H 6 M 144 -4 H 156 V 8 M -6 61 V 73 H 6 M 144 73 H 156 V 61" stroke="rgba(0, 229, 255, 0.45)" stroke-width="0.9" stroke-linecap="round"/>
+      <path d="M 46 -3 V 3 M 46 66 V 72" stroke="rgba(255, 255, 255, 0.35)" stroke-width="0.75" stroke-dasharray="1.5 1.5"/>
+    </g>
+    <g mask="url(#dcm-avatar-mask)">
+      <path d="M 7.5 68 V 7.5 H 19 A 27 27 0 0 1 46 34.5 A 27 27 0 0 0 73 61.5 A 27 27 0 0 0 94.5 50.5" stroke="#FFFFFF" stroke-width="14.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+      <path d="M 0 61.5 H 19 A 27 27 0 0 0 46 34.5 A 27 27 0 0 1 73 7.5 A 27 27 0 0 1 92 16 L 113 36 L 142 10 V 68" stroke="#FFFFFF" stroke-width="14.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+      <rect width="150" height="69" fill="url(#dcm-avatar-grid)"/>
+      <path d="M 7.5 68 V 7.5 H 19 A 27 27 0 0 1 46 34.5 A 27 27 0 0 0 73 61.5 A 27 27 0 0 0 94.5 50.5" stroke="rgba(3, 10, 28, 0.55)" stroke-width="1" stroke-dasharray="2.5 2.5"/>
+      <path d="M 0 61.5 H 19 A 27 27 0 0 0 46 34.5 A 27 27 0 0 1 73 7.5 A 27 27 0 0 1 92 16 L 113 36 L 142 10 V 68" stroke="rgba(3, 10, 28, 0.55)" stroke-width="1" stroke-dasharray="2.5 2.5"/>
+      <g>
+        <circle cx="7.5" cy="7.5" r="1.7" fill="#030A1C" stroke="#00E5FF" stroke-width="0.9"/>
+        <circle cx="7.5" cy="61.5" r="1.7" fill="#030A1C" stroke="#00E5FF" stroke-width="0.9"/>
+        <circle cx="46" cy="34.5" r="2" fill="#030A1C" stroke="#00E5FF" stroke-width="1"/>
+        <circle cx="73" cy="7.5" r="1.7" fill="#030A1C" stroke="#00E5FF" stroke-width="0.9"/>
+        <circle cx="73" cy="61.5" r="1.7" fill="#030A1C" stroke="#00E5FF" stroke-width="0.9"/>
+        <circle cx="90.8" cy="54.8" r="1.7" fill="#030A1C" stroke="#00E5FF" stroke-width="0.9"/>
+        <circle cx="113" cy="36" r="1.7" fill="#030A1C" stroke="#00E5FF" stroke-width="0.9"/>
+        <circle cx="142" cy="10" r="1.7" fill="#030A1C" stroke="#00E5FF" stroke-width="0.9"/>
+        <circle cx="142" cy="61.5" r="1.7" fill="#030A1C" stroke="#00E5FF" stroke-width="0.9"/>
+      </g>
+    </g>
+  </g>
+</svg>
